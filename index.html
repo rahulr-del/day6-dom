@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="heading-id">
+        day 6
+    </h1 >
+    <p id="paragraph-id">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Nisi quam quod eius amet fugit blanditiis alias at. Et voluptatem praesentium temporibus a ab nostrum adipisci eveniet veritatis, voluptatum neque at?
+    </p>
+    <button  id="button-id">
+        toggle
+    </button>
+</body>
+<script>
+    const heading = document.getElementById('heading-id');
+    //console.log(heading.innerText);
+    heading.style.color="blue";
+        
+    const button=document.getElementById('button-id');
+    button.addEventListener("click",function(){
+        button.innerText="please wait.....";
+        button.disabled=true;
+        document.body.style.background="black"
+        const para =document.getElementById("paragraph-id");
+        para.style.color=("white")
+    });
+
+</script>
+
+
+</html>
